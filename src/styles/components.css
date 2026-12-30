@@ -40,13 +40,13 @@
 
 /* Color Variants */
 .pwa-btn--primary {
-  background-color: var(--pwa-brand-500);
+  background-color: var(--pwa-brand-600);
   color: var(--pwa-brand-contrast);
   box-shadow: var(--pwa-shadow-sm);
 }
 
 .pwa-btn--primary:hover:not(:disabled) {
-  background-color: var(--pwa-brand-600);
+  background-color: color-mix(in oklab, var(--pwa-brand-600) 85%, black);
 }
 
 .pwa-btn--secondary {
@@ -76,7 +76,7 @@
 }
 
 .pwa-btn--danger:hover:not(:disabled) {
-  background-color: #e11d48;
+  background-color: #be123c;
 }
 
 .pwa-btn--soft {

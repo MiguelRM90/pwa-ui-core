@@ -34,6 +34,13 @@ import { PwaService } from '../../services/pwa.service.js';
       justify-content: center;
       gap: 0.75rem;
     }
+    .pwa-header__banner .pwa-btn--primary {
+      background-color: #ffffff;
+      color: var(--pwa-brand-600);
+    }
+    .pwa-header__banner .pwa-btn--primary:hover:not(:disabled) {
+      background-color: var(--pwa-slate-100);
+    }
     .pwa-header__inner {
       display: flex;
       align-items: center;

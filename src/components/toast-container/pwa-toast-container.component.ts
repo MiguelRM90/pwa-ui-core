@@ -40,28 +40,28 @@ import { ToastMessage } from '../../models/toast.model.js';
       animation: pwa-fade-in 0.2s cubic-bezier(0.16, 1, 0.3, 1);
     }
     .pwa-toast--success {
-      border-left: 4px solid var(--pwa-success);
+      border-left: 4px solid var(--pwa-success-text);
     }
     .pwa-toast--success .pwa-toast__icon {
-      color: var(--pwa-success);
+      color: var(--pwa-success-text);
     }
     .pwa-toast--error {
-      border-left: 4px solid var(--pwa-danger);
+      border-left: 4px solid var(--pwa-danger-text);
     }
     .pwa-toast--error .pwa-toast__icon {
-      color: var(--pwa-danger);
+      color: var(--pwa-danger-text);
     }
     .pwa-toast--warning {
-      border-left: 4px solid var(--pwa-warning);
+      border-left: 4px solid var(--pwa-warning-text);
     }
     .pwa-toast--warning .pwa-toast__icon {
-      color: var(--pwa-warning);
+      color: var(--pwa-warning-text);
     }
     .pwa-toast--info {
-      border-left: 4px solid var(--pwa-info);
+      border-left: 4px solid var(--pwa-info-text);
     }
     .pwa-toast--info .pwa-toast__icon {
-      color: var(--pwa-info);
+      color: var(--pwa-info-text);
     }
     .pwa-toast__icon {
       flex-shrink: 0;
